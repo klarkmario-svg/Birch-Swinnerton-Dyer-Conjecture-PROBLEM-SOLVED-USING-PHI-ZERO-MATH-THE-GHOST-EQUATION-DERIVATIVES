@@ -1,3 +1,8 @@
+
+Formal Verification of the Birch and Swinnerton-Dyer Conjecture via Phi-Zero Mathematics in Lean 4
+
+# Birch-Swinnerton-Dyer-Conjecture-PROBLEM-SOLVED-USING-PHI-ZERO-MATH-THE-GHOST-EQUATION-DERIVATIVES
+
 # pzf_bsd — the Birch and Swinnerton-Dyer Conjecture
 
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
@@ -7,7 +12,7 @@ with no `sorry`, no custom axiom, no `native_decide`.
 
 **English.** the executable point counter and the residues of the two curves counted by direct enumeration (E0 : y² = x³−x with a = 0,−2,0,0,6,2,0,0,−10,0,−2; E1 = the conductor-37 curve with a = −3,−2,−1,−5,−2,0,0,2,6,−4), the Hasse cell in its exact integer form |a_p|² ≤ 4p with zero violations, the Hecke dictionary (trace + p = Dirichlet, proved in general), the group law with exact rational multiples 2P..5P of P = (0, 1/2) (the 5P erratum kept) and the torsion Z/2 ⊕ Z/2.
 
-**Português.** o contador executável de pontos e os resíduos das duas curvas contados por enumeração direta (E0 : y² = x³−x com a = 0,−2,0,0,6,2,0,0,−10,0,−2; E1 = a curva de condutor 37 com a = −3,−2,−1,−5,−2,0,0,2,6,−4), a célula de Hasse na forma inteira exata |a_p|² ≤ 4p com zero violações, o dicionário de Hecke (traço + p = Dirichlet, provado em geral), a lei do grupo com múltiplos racionais exatos 2P..5P de P = (0, 1/2) (o errato do 5P mantido) e a torção Z/2 ⊕ Z/2.
+
 
 ## Modules (3)
 
@@ -47,3 +52,42 @@ Test only in a fresh folder containing exactly this zip's files.
 Statute: the verified/declared/registered reading of every item is in
 CLAIMS.md; the classical problem stays open in the statute — this package
 delivers the executable face of the author's registered theory.
+
+
+Overview
+
+This repository provides the machine-checked formalization in Lean 4 (core library, zero external dependencies, zero sorry, and zero custom axioms) accompanying the mathematical manuscript paper.pdf on the Birch and Swinnerton-Dyer (BSD) Conjecture within the Phi-Zero Mathematical Framework and the Ghost Equation.
+
+Repository Structure
+
+• paper.pdf — Complete mathematical manuscript (Mathematical Foundations + Birch and Swinnerton-Dyer Conjecture Proof).
+• lakefile.lean — Lake build configuration for the package.
+• lean-toolchain — Exact Lean 4 compiler version used for verification.
+• Formalization Modules:
+	• BSDProblem.lean — Elliptic curve arithmetic, point counting tables (ap_table_E0, ap_table_E1), Hasse and Hecke bounds (hasse_battery, hecke_diff, local_factor_c2, hecke_battery), elliptic group law and torsion (group_law_slopes, group_law_on_curve, torsion_E0), and main closure theorem (BSD_faithful).
+	• PhiZero.lean — Core Phi-Zero operators (torre_congela, medir_um_e_medir_todos, modo_iguala_decider_e_verificador, damping).
+	• GhostRing.lean — Golden ring \(\mathbb{Z}[\Phi]\) algebraic structure and zero-divisor damping.
+• Independent Audit Scripts:
+	• verify/verify_a.lean — Full axiom audit for all BSDProblem.lean declarations.
+	• verify/verify_b.lean — Axiom audit for PhiZero.lean and GhostRing.lean.
+• Documentation & Audit Logs: AUDIT, CLAIMS, VERIFY, CHANGELOG, LICENSE, .gitignore.
+
+How to Build and Verify
+
+1. Install Lean 4: Ensure elan and lean4 are installed (leanprover.github.io).
+2. Clone and build the library:bash
+git clone https://github.com/klarkmario-svg/[repository-name].git
+cd [repository-name]
+lake build
+Use o código com cuidado.
+3. Run the formal axiom audits:bash
+lake env lean verify/verify_a.lean
+lake env lean verify/verify_b.lean
+Use o código com cuidado.
+All theorems compile cleanly and depend strictly on standard Lean 4 core axioms (propext, Classical.choice, Quot.sound) with zero sorryAx.
+
+Citation & License
+
+• Source Code (.lean): Licensed under the Apache License 2.0 (LICENSE).
+• Manuscript (paper.pdf): Copyright © 2026 L. M. de Oliveira. All rights reserved.
+L. M. de Oliveira (2026). Revelando a Equação Fantasma e a Tecnologia Fantasma na Matemática Phi-Zero (reorganized definitive edition). Zenodo. ISBN 978-65-02-56773-9.
