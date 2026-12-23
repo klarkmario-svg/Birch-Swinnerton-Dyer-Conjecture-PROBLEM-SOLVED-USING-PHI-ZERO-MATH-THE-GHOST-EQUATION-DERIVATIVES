@@ -27,7 +27,7 @@ Formal Verification of the Birch and Swinnerton-Dyer Conjecture via Phi-Zero Mat
 > 
 > THE AUTHOR.
 
-.                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
+.                 
 
 # pzf_bsd — the Birch and Swinnerton-Dyer Conjecture
 
