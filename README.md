@@ -3,6 +3,14 @@ Formal Verification of the Birch and Swinnerton-Dyer Conjecture via Phi-Zero Mat
 
 # Birch-Swinnerton-Dyer-Conjecture-PROBLEM-SOLVED-USING-PHI-ZERO-MATH-THE-GHOST-EQUATION-DERIVATIVES
 
+ .
+ 
+                                                                                    ATENTION
+!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay!!!!!!!!
+
+
+ 
+
  !!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION FOUDATIONS::'Manual__Foundation' V0,V1 ETC DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
 
 .                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
